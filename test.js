@@ -134,5 +134,17 @@ ok('TLS 1.3 hybrid', html.includes('TLS 1.3') && /hybrid/i.test(html));
 ok('no breaking claims', !/break RSA|factor.*2048.*for you|crack/i.test(html.replace('not proven broken','')));
 ok('no JS errors at end', errors.length === 0);
 
+const specReadme = fs.readFileSync(path.join(__dirname, "README.md"), "utf8");
+ok("spec v1000 privacy note", html.includes("Local/offline-first privacy"));
+ok("spec data stays on device", html.includes("data stays on this device"));
+ok("spec no-overflow guard", html.includes("overflow-x:hidden") && html.includes("max-width:100%"));
+ok("spec focus visible", html.includes(":focus-visible"));
+ok("spec reduced motion", html.includes("prefers-reduced-motion"));
+ok("spec aria-current rail", html.includes('setAttribute("aria-current","page")'));
+ok("spec README section", specReadme.includes("## New specifications v1000.0"));
+ok("spec README guide+promo", specReadme.includes("guide.png") && specReadme.includes("promo.mp4"));
+ok("spec README permission rules", specReadme.includes("moelzy merges") && /[Aa]sk first/.test(specReadme) && specReadme.includes("All Rights Reserved"));
+click(d.querySelector('nav.rail button[data-page="learn"]'));
+ok('spec rail click sets aria-current', d.querySelector('nav.rail button[data-page="learn"]').getAttribute('aria-current') === 'page' && d.getElementById('page-learn').classList.contains('on'));
 console.log(`\n${pass}/${pass + fail} pass, ${fail} failed`);
 process.exit(fail ? 1 : 0);
