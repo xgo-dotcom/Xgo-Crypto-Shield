@@ -6,7 +6,7 @@ encryption ready — in plain English.**
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy,
 redistribute or use commercially without permission.
 
-Suggested price: **US$19**
+Subscription: A$20/month
 
 Built after Joel watched *"Is RSA-2048 Broken? What Actually Happened"*.
 No working attack was shown in that video, and RSA-2048 is **not proven
@@ -115,3 +115,12 @@ project. Pull request only — no direct pushes — with at least one
 approval, and moelzy merges. All Rights Reserved © 2026 Joel
 Garland / Xgo — do not copy, redistribute or use commercially
 without permission (see `LICENSE`).
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+

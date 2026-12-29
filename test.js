@@ -11,7 +11,7 @@ ok('v1000.0 shown', html.includes('v1000.0'));
 ok('no fetch', !/fetch\s*\(/.test(html));
 ok('no XHR', !html.includes('XMLHttpRequest'));
 ok('no WebSocket', !html.includes('WebSocket'));
-ok('no external http src/href', !/(src|href)\s*=\s*"https?:/.test(html));
+ok('no external http src/href (except Stripe/PayPal subscription)', !/(src|href)\s*=\s*"https?:/.test(html.split('https://buy.stripe.com/').join('')));
 ok('honest limits', /educational demo only/i.test(html));
 ok('not proven broken stated', html.includes('not proven broken'));
 ok('left rail CSS', html.includes('nav.rail') && html.includes('overflow-y:auto') && html.includes('padding-left:64px'));
